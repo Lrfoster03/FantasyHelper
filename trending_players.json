@@ -1,0 +1,202 @@
+[
+  {
+    "player_id": "4381",
+    "name": "Taysom Hill",
+    "position": "TE",
+    "team": "NO",
+    "adds": 0,
+    "drops": 0
+  },
+  {
+    "player_id": "9480",
+    "name": "Brenton Strange",
+    "position": "TE",
+    "team": "JAX",
+    "adds": 0,
+    "drops": 0
+  },
+  {
+    "player_id": "2505",
+    "name": "Darren Waller",
+    "position": "TE",
+    "team": "MIA",
+    "adds": 0,
+    "drops": 0
+  },
+  {
+    "player_id": "7021",
+    "name": "Rico Dowdle",
+    "position": "RB",
+    "team": "CAR",
+    "adds": 0,
+    "drops": 0
+  },
+  {
+    "player_id": "11571",
+    "name": "Isaiah Davis",
+    "position": "RB",
+    "team": "NYJ",
+    "adds": 0,
+    "drops": 0
+  },
+  {
+    "player_id": "8117",
+    "name": "Jalen Tolbert",
+    "position": "WR",
+    "team": "DAL",
+    "adds": 0,
+    "drops": 0
+  },
+  {
+    "player_id": "1339",
+    "name": "Zach Ertz",
+    "position": "TE",
+    "team": "WAS",
+    "adds": 0,
+    "drops": 0
+  },
+  {
+    "player_id": "9506",
+    "name": "Sean Tucker",
+    "position": "RB",
+    "team": "TB",
+    "adds": 0,
+    "drops": 0
+  },
+  {
+    "player_id": "17",
+    "name": "Matt Prater",
+    "position": "K",
+    "team": "BUF",
+    "adds": 0,
+    "drops": 0
+  },
+  {
+    "player_id": "3269",
+    "name": "Chris Moore",
+    "position": "WR",
+    "team": "WAS",
+    "adds": 0,
+    "drops": 0
+  },
+  {
+    "player_id": "7694",
+    "name": "Tommy Tremble",
+    "position": "TE",
+    "team": "CAR",
+    "adds": 0,
+    "drops": 0
+  },
+  {
+    "player_id": "12498",
+    "name": "Mason Taylor",
+    "position": "TE",
+    "team": "NYJ",
+    "adds": 0,
+    "drops": 0
+  },
+  {
+    "player_id": "8136",
+    "name": "Rachaad White",
+    "position": "RB",
+    "team": "TB",
+    "adds": 0,
+    "drops": 0
+  },
+  {
+    "player_id": "11610",
+    "name": "Malik Washington",
+    "position": "WR",
+    "team": "MIA",
+    "adds": 0,
+    "drops": 0
+  },
+  {
+    "player_id": "10213",
+    "name": "Tre Tucker",
+    "position": "WR",
+    "team": "LV",
+    "adds": 0,
+    "drops": 0
+  },
+  {
+    "player_id": "CLE",
+    "name": "Cleveland",
+    "position": "DEF",
+    "team": "CLE",
+    "adds": 0,
+    "drops": 0
+  },
+  {
+    "player_id": "421",
+    "name": "Matthew Stafford",
+    "position": "QB",
+    "team": "LAR",
+    "adds": 0,
+    "drops": 0
+  },
+  {
+    "player_id": "12455",
+    "name": "Brashard Smith",
+    "position": "RB",
+    "team": "KC",
+    "adds": 0,
+    "drops": 0
+  },
+  {
+    "player_id": "10219",
+    "name": "Chris Rodriguez",
+    "position": "RB",
+    "team": "WAS",
+    "adds": 0,
+    "drops": 0
+  },
+  {
+    "player_id": "ARI",
+    "name": "Arizona",
+    "position": "DEF",
+    "team": "ARI",
+    "adds": 0,
+    "drops": 0
+  },
+  {
+    "player_id": "12457",
+    "name": "Jaydon Blue",
+    "position": "RB",
+    "team": "DAL",
+    "adds": 0,
+    "drops": 0
+  },
+  {
+    "player_id": "11650",
+    "name": "Luke McCaffrey",
+    "position": "WR",
+    "team": "WAS",
+    "adds": 0,
+    "drops": 0
+  },
+  {
+    "player_id": "11783",
+    "name": "Ryan Flournoy",
+    "position": "WR",
+    "team": "DAL",
+    "adds": 0,
+    "drops": 0
+  },
+  {
+    "player_id": "4454",
+    "name": "Kendrick Bourne",
+    "position": "WR",
+    "team": "SF",
+    "adds": 0,
+    "drops": 0
+  },
+  {
+    "player_id": "7607",
+    "name": "Michael Carter",
+    "position": "RB",
+    "team": "ARI",
+    "adds": 0,
+    "drops": 0
+  }
+]
